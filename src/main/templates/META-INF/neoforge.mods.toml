@@ -48,6 +48,7 @@ logoFile="create_ice_creams.png"
 # The description text for the mod (multi line!) (#mandatory)
 description='''
 Delicious ice creams powered by Create!
+Made with be-leaf
 '''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
