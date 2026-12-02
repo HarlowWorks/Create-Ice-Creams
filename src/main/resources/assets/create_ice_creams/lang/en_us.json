@@ -1,5 +1,6 @@
 {
 
-"item.create_ice_creams.vanilla_cream": "Vanilla Cream"
-
+"item.create_ice_creams.vanilla_cream": "Vanilla Cream",
+"item.create_ice_creams.chocolate_cream": "Chocolate Cream",
+"creativetab.create_ice_creams.ice_creams": "Create: Ice & Creams"
 }
