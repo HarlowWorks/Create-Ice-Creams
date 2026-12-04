@@ -1,6 +1,8 @@
 {
-
-"item.create_ice_creams.vanilla_cream": "Vanilla Cream",
-"item.create_ice_creams.chocolate_cream": "Chocolate Cream",
-"creativetab.create_ice_creams.ice_creams": "Create: Ice & Creams"
+  "item.create_ice_creams.cone": "Cone",
+  "item.create_ice_creams.vanilla_cream": "Vanilla Cream",
+  "item.create_ice_creams.chocolate_cream": "Chocolate Cream",
+  "item.create_ice_creams.vanilla_ice_cream_cone": "Vanilla Ice Cream Cone",
+  "item.create_ice_creams.chocolate_ice_cream_cone": "Chocolate Ice Cream Cone",
+  "creativetab.create_ice_creams.ice_creams": "Create: Ice & Creams"
 }

@@ -12,5 +12,7 @@ public class CreateIceCreams {
         ModItems.ITEMS.register(modEventBus);
         ModCreativeModeTabs.CREATIVE_MODE_TAB.register(modEventBus);
 
+        // TODO: Remake textures
+
     }
 }

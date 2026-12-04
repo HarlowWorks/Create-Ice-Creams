@@ -20,6 +20,9 @@ public class ModCreativeModeTabs {
                     .displayItems(((itemDisplayParameters, output) -> {
                         output.accept(ModItems.VANILLA_CREAM);
                         output.accept(ModItems.CHOCOLATE_CREAM);
+                        output.accept(ModItems.CONE);
+                        output.accept(ModItems.VANILLA_ICE_CREAM_CONE);
+                        output.accept(ModItems.CHOCOLATE_ICE_CREAM_CONE);
                     })).build());
 
     public static void register(IEventBus eventBus) {

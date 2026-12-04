@@ -1,0 +1,16 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "item": "create_ice_creams:cone"
+    },
+    {
+      "item": "create_ice_creams:vanilla_cream"
+    }
+  ],
+  "results": [
+    {
+      "id": "create_ice_creams:vanilla_ice_cream_cone"
+    }
+  ]
+}
